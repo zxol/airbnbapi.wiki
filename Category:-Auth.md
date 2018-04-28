@@ -1,4 +1,4 @@
-## 1. AUTHORIZATION
+## AUTHORIZATION
 
 ### testAuth
 
