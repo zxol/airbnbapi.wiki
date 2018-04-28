@@ -1,13 +1,13 @@
 # *Unofficial* __airbnb.com__ REST API wrapper for node.js
 
 ## Contents
-1. [Authorization](https://github.com/zxol/airbnbapi/wiki/Catagory:-Auth)
-1. Users
-1. Calendars
-1. Listings
-1. Threads
-1. Reservations
-1. Posting
+1. [Authorization](https://github.com/zxol/airbnbapi/wiki/Category:-Auth)
+1. [Users](https://github.com/zxol/airbnbapi/wiki/Category:-Users)
+1. [Calendars](https://github.com/zxol/airbnbapi/wiki/Category:-Calendars)
+1. [Listings](https://github.com/zxol/airbnbapi/wiki/Category:-Listings)
+1. [Threads](https://github.com/zxol/airbnbapi/wiki/Category:-Threads)
+1. [Reservations](https://github.com/zxol/airbnbapi/wiki/Category:-Reservations)
+1. [Posting](https://github.com/zxol/airbnbapi/wiki/Category:-Posting)
 
 ---
 
