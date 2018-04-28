@@ -1,5 +1,3 @@
-## AUTHORIZATION
-
 ### testAuth
 
 Test a token
