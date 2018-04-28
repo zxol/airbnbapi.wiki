@@ -1,4 +1,4 @@
-## 2. USERS
+## USERS
 
 ### getGuestInfo
 Get a user's public facing information
