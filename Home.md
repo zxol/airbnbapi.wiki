@@ -1,10 +1,5 @@
 # *Unofficial* __airbnb.com__ REST API wrapper for node.js
 
-![](http://eloisecleans.com/blog/wp-content/uploads/2018/02/airbnb-logo-png-logo-black-transparent-airbnb-329-300x300.png)
-![](https://cdn2.iconfinder.com/data/icons/nodejs-1/256/nodejs-256.png)
-
----
-
 ## Contents
 1. [Authorization](https://github.com/zxol/airbnbapi/wiki/Catagory:-Auth)
 1. Users
@@ -13,6 +8,11 @@
 1. Threads
 1. Reservations
 1. Posting
+
+---
+
+![](http://eloisecleans.com/blog/wp-content/uploads/2018/02/airbnb-logo-png-logo-black-transparent-airbnb-329-300x300.png)
+![](https://cdn2.iconfinder.com/data/icons/nodejs-1/256/nodejs-256.png)
 
 ---
 
