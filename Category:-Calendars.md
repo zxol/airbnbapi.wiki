@@ -1,5 +1,3 @@
-## 3. CALENDARS
-
 ### getPublicListingCalendar
 Public availability and price data on a listing.  `count` is the duration in months.
 ```javascript
