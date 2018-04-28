@@ -1,5 +1,3 @@
-## LISTINGS
-
 ### listingSearch
 Airbnb's mighty search bar in JSON form.  More options coming soon.
 ```javascript
