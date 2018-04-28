@@ -5,6 +5,17 @@
 
 ---
 
+## Contents
+1. [Authorization](https://github.com/zxol/airbnbapi/wiki/Catagory:-Auth)
+1. Users
+1. Calendars
+1. Listings
+1. Threads
+1. Reservations
+1. Posting
+
+---
+
 Hi there!  
 *Disclaimer: this library is not associated with airbnb.com and should only be used for non-profit and educational reasons.*  
 This is a pre 1.0 library.  Please request endpoints and functionality as repo issues.  Collaborators wanted!
