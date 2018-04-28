@@ -1,5 +1,3 @@
-## USERS
-
 ### getGuestInfo
 Get a user's public facing information
 ```javascript
